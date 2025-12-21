@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="AboutEntryAuthor" xml:space="preserve">
+        <value>作者：</value>
+    </data>
+    <data name="AboutEntryDiscord" xml:space="preserve">
+        <value>Discord：</value>
+    </data>
+    <data name="AboutEntryVersion" xml:space="preserve">
+        <value>版本：</value>
+    </data>
+    <data name="AreaNameAnemos" xml:space="preserve">
+        <value>常风之地</value>
+    </data>
+    <data name="AreaNameHydatos" xml:space="preserve">
+        <value>丰水之地</value>
+    </data>
+    <data name="AreaNamePagos" xml:space="preserve">
+        <value>恒冰之地</value>
+    </data>
+    <data name="AreaNamePyros" xml:space="preserve">
+        <value>涌火之地</value>
+    </data>
+    <data name="BunnyWindowRespawning" xml:space="preserve">
+        <value>刷新于：</value>
+    </data>
+    <data name="BunnyWindowRespawningsoon" xml:space="preserve">
+        <value> 马上 </value>
+    </data>
+    <data name="BunnyWindowStatusAlive" xml:space="preserve">
+        <value>存活</value>
+    </data>
+    <data name="BunnyWindowStatusUnknown" xml:space="preserve">
+        <value>未知</value>
+    </data>
+    <data name="ChatDeadFairyNote" xml:space="preserve">
+        <value>正在从追踪中移除消失的元灵。</value>
+    </data>
+    <data name="ChatErrorFairyMapMarkers" xml:space="preserve">
+        <value>无法在地图上放置元灵标记</value>
+    </data>
+    <data name="ChatErrorFairyMarkers" xml:space="preserve">
+        <value>元灵追踪需要重置，请前往所有列出的地点进行更新。</value>
+    </data>
+    <data name="ChatErrorFairyMinimapMarkers" xml:space="preserve">
+        <value>无法在小地图上放置元灵标记</value>
+    </data>
+    <data name="ChatErrorMapMarkers" xml:space="preserve">
+        <value>无法在地图上放置所有标记</value>
+    </data>
+    <data name="ChatErrorMinimapMarkers" xml:space="preserve">
+        <value>无法在小地图上放置所有标记</value>
+    </data>
+    <data name="ChatErrorNotInEureka" xml:space="preserve">
+        <value>您不在优雷卡，此命令不可用。</value>
+    </data>
+    <data name="ChatNewChestFound" xml:space="preserve">
+        <value>您发现了一个新的宝箱位置</value>
+    </data>
+    <data name="ChatNewChestFoundDevNote" xml:space="preserve">
+        <value>请考虑将以下信息发送给开发者：</value>
+    </data>
+    <data name="ChatNewChestFoundFeedback" xml:space="preserve">
+        <value>（请不要使用反馈功能发送此信息）</value>
+    </data>
+    <data name="ConfigButtonAddMapMarkers" xml:space="preserve">
+        <value>添加标记</value>
+    </data>
+    <data name="ConfigButtonCirclePreview" xml:space="preserve">
+        <value>预览</value>
+    </data>
+    <data name="ConfigButtonDiscordForumThread" xml:space="preserve">
+        <value>Discord 讨论帖</value>
+    </data>
+    <data name="ConfigButtonFairyAll" xml:space="preserve">
+        <value>在聊天栏发送全部</value>
+    </data>
+    <data name="ConfigButtonGithubIssues" xml:space="preserve">
+        <value>问题反馈</value>
+    </data>
+    <data name="ConfigButtonRemoveMapMarkers" xml:space="preserve">
+        <value>移除标记</value>
+    </data>
+    <data name="ConfigButtonStartNew" xml:space="preserve">
+        <value>开始新的Tracker</value>
+    </data>
+    <data name="ConfigHeaderBunny" xml:space="preserve">
+        <value>幸福兔</value>
+    </data>
+    <data name="ConfigHeaderBunnyCarrot" xml:space="preserve">
+        <value>幸运胡萝卜</value>
+    </data>
+    <data name="ConfigHeaderFormat" xml:space="preserve">
+        <value>格式：</value>
+    </data>
+    <data name="ConfigHeaderKnownLocations" xml:space="preserve">
+        <value>已知位置</value>
+    </data>
+    <data name="ConfigHeaderMapStats" xml:space="preserve">
+        <value>地图统计：</value>
+    </data>
+    <data name="ConfigHeaderMarkerSetHeader" xml:space="preserve">
+        <value>地图标记</value>
+    </data>
+    <data name="ConfigHeaderPop" xml:space="preserve">
+        <value>出现</value>
+    </data>
+    <data name="ConfigHeaderPotHelperHeader" xml:space="preserve">
+        <value>魔法罐助手窗口</value>
+    </data>
+    <data name="ConfigHeaderEngagements" xml:space="preserve">
+        <value>紧急遭遇战</value>
+    </data>
+    <data name="ConfigHeaderTower" xml:space="preserve">
+        <value>两歧塔</value>
+    </data>
+    <data name="ConfigHeaderGeneral" xml:space="preserve">
+        <value>通用</value>
+    </data>
+    <data name="ConfigHeaderProximityNotification" xml:space="preserve">
+        <value>接近通知</value>
+    </data>
+    <data name="ConfigHeaderTotalStats" xml:space="preserve">
+        <value>总统计：</value>
+    </data>
+    <data name="ConfigHeaderTracker" xml:space="preserve">
+        <value>Tracker:</value>
+    </data>
+    <data name="ConfigHeaderTreasure" xml:space="preserve">
+        <value>宝箱</value>
+    </data>
+    <data name="ConfigInputPW" xml:space="preserve">
+        <value>密码</value>
+    </data>
+    <data name="ConfigInputURL" xml:space="preserve">
+        <value>副本链接</value>
+    </data>
+    <data name="ConfigOptionBunnyLowLevelFates" xml:space="preserve">
+        <value>仅显示低等级FATE</value>
+    </data>
+    <data name="ConfigOptionBunnyWindow" xml:space="preserve">
+        <value>进入时显示窗口</value>
+    </data>
+    <data name="ConfigOptionClearMemory" xml:space="preserve">
+        <value>清除记忆</value>
+    </data>
+    <data name="ConfigOptionCofferIcons" xml:space="preserve">
+        <value>进入时添加宝箱图标</value>
+    </data>
+    <data name="ConfigOptionCopyShoutMessage" xml:space="preserve">
+        <value>复制喊话消息</value>
+    </data>
+    <data name="ConfigOptionDrawCircle" xml:space="preserve">
+        <value>绘制附近的宝箱范围圈</value>
+    </data>
+    <data name="ConfigOptionEcho" xml:space="preserve">
+        <value>在聊天栏发送消息</value>
+    </data>
+    <data name="ConfigOptionEchoFairy" xml:space="preserve">
+        <value>发送消息</value>
+    </data>
+    <data name="ConfigOptionEchoNM" xml:space="preserve">
+        <value>发送消息</value>
+    </data>
+    <data name="ConfigOptionFastSwitcher" xml:space="preserve">
+        <value>显示快速切换悬浮窗</value>
+    </data>
+    <data name="ConfigOptionFateWindow" xml:space="preserve">
+        <value>进入时显示FATE窗口</value>
+    </data>
+    <data name="ConfigOptionEngagementsPot" xml:space="preserve">
+        <value>显示存活的魔法罐</value>
+    </data>
+    <data name="ConfigOptionTowerTabName" xml:space="preserve">
+        <value>更改标签页名称</value>
+    </data>
+    <data name="ConfigOptionTowerTabTooltip" xml:space="preserve">
+        <value>如果两歧塔已激活，则在标签页名称上添加一个小的指示符“(激活)”。</value>
+    </data>
+    <data name="ConfigOptionEngagementsHide" xml:space="preserve">
+        <value>在紧急遭遇战中隐藏</value>
+    </data>
+    <data name="ConfigOptionFlag" xml:space="preserve">
+        <value>放置地图标记</value>
+    </data>
+    <data name="ConfigOptionMemoryTimer" xml:space="preserve">
+        <value>X秒后清除</value>
+    </data>
+    <data name="ConfigOptionOpenShoutWindow" xml:space="preserve">
+        <value>显示喊话窗口</value>
+    </data>
+    <data name="ConfigOptionRandomizeCoords" xml:space="preserve">
+        <value>随机化地图坐标</value>
+    </data>
+    <data name="ConfigOptionShortNames" xml:space="preserve">
+        <value>使用简称</value>
+    </data>
+    <data name="ConfigOptionShowPT" xml:space="preserve">
+        <value>在喊话窗口中显示PT</value>
+    </data>
+    <data name="ConfigOptionSoundNM" xml:space="preserve">
+        <value>播放声音</value>
+    </data>
+    <data name="ConfigOptionSpawnNotification" xml:space="preserve">
+        <value>播放出现音效</value>
+    </data>
+    <data name="ConfigOptionSoundCESpawn" xml:space="preserve">
+        <value>播放紧急遭遇战音效</value>
+    </data>
+    <data name="ConfigOptionSoundFateSpawn" xml:space="preserve">
+        <value>播放FATE音效</value>
+    </data>
+    <data name="ConfigOptionSoundTowerSpawn" xml:space="preserve">
+        <value>播放两歧塔音效</value>
+    </data>
+    <data name="ConfigOptionSwitcherPosition" xml:space="preserve">
+        <value>置于地图下方</value>
+    </data>
+    <data name="ConfigOptionToast" xml:space="preserve">
+        <value>显示弹窗通知</value>
+    </data>
+    <data name="ConfigOptionToastFairy" xml:space="preserve">
+        <value>显示弹窗通知</value>
+    </data>
+    <data name="ConfigOptionToastNM" xml:space="preserve">
+        <value>显示弹窗通知</value>
+    </data>
+    <data name="ConfigOptionUse12h" xml:space="preserve">
+        <value>使用12小时制</value>
+    </data>
+    <data name="ConfigOptionUseET" xml:space="preserve">
+        <value>改用艾欧泽亚时间</value>
+    </data>
+    <data name="ConfigTooltipBunnyLowLevelFates" xml:space="preserve">
+        <value>仅显示恒冰和涌火之地的低等级幸福兔FATE。</value>
+    </data>
+    <data name="ConfigTooltipBunnyWindow" xml:space="preserve">
+        <value>或使用命令“/elbunny”。</value>
+    </data>
+    <data name="ConfigOptionAutoPots" xml:space="preserve">
+        <value>自动切换到魔法罐罐标记</value>
+    </data>
+    <data name="ConfigTooltipAutoPots" xml:space="preserve">
+        <value>当有魔法罐跟随您时，自动在地图上显示魔法罐宝藏位置。</value>
+    </data>
+    <data name="ConfigTooltipClearMemory" xml:space="preserve">
+        <value>在未被看到X秒后，移除已发现的宝藏和胡萝卜，以便通知可以重新出现。</value>
+    </data>
+    <data name="ConfigTooltipCofferIcons" xml:space="preserve">
+        <value>进入优雷卡时添加宝箱位置。</value>
+    </data>
+    <data name="ConfigTooltipDrawCircle" xml:space="preserve">
+        <value>如果玩家靠近宝箱位置，则绘制一个圆圈。</value>
+    </data>
+    <data name="ConfigTooltipOpenTracker" xml:space="preserve">
+        <value>在浏览器中打开Tracker</value>
+    </data>
+    <data name="ConfigTooltipShowPT" xml:space="preserve">
+        <value>禁用此选项将从喊话消息中移除时间元素。</value>
+    </data>
+    <data name="ConfigTooltipStartNew" xml:space="preserve">
+        <value>仅在优雷卡中可用</value>
+    </data>
+    <data name="LogCategoryNight" xml:space="preserve">
+        <value>夜间</value>
+    </data>
+    <data name="LogCategorySprites" xml:space="preserve">
+        <value>元灵</value>
+    </data>
+    <data name="LogError" xml:space="preserve">
+        <value>无法读取笔记</value>
+    </data>
+    <data name="LogWrongTab" xml:space="preserve">
+        <value>请在“探索型任务”类别中打开您的挑战笔记</value>
+    </data>
+    <data name="LogWrongTabNote" xml:space="preserve">
+        <value>无法检测优雷卡进度。</value>
+    </data>
+    <data name="QuestLogAetheryteText" xml:space="preserve">
+        <value>以太之光解锁：</value>
+    </data>
+    <data name="QuestLogHeader" xml:space="preserve">
+        <value>当前区域</value>
+    </data>
+    <data name="QuestLogHydatos60Tip1" xml:space="preserve">
+        <value>此任务解锁巴尔德西昂兵武塔。</value>
+    </data>
+    <data name="QuestLogOutside" xml:space="preserve">
+        <value>不在优雷卡…</value>
+    </data>
+    <data name="QuestLogReturnToDrake" xml:space="preserve">
+        <value>返回德雷克处</value>
+    </data>
+    <data name="QuestLogReturnToGerolt" xml:space="preserve">
+        <value>返回盖罗尔特处</value>
+    </data>
+    <data name="QuestLogReturnToKrile" xml:space="preserve">
+        <value>返回库尔勒处</value>
+    </data>
+    <data name="QuestLogTabItemQuestLevel" xml:space="preserve">
+        <value>等级</value>
+    </data>
+    <data name="QuestLogTalkToDrake" xml:space="preserve">
+        <value>与德雷克对话</value>
+    </data>
+    <data name="QuestLogTalkToGerolt" xml:space="preserve">
+        <value>与盖罗尔特对话</value>
+    </data>
+    <data name="QuestLogTalkToKrile" xml:space="preserve">
+        <value>与库尔勒对话</value>
+    </data>
+    <data name="ShoutButtonClose" xml:space="preserve">
+        <value>关闭</value>
+    </data>
+    <data name="ShoutButtonPost" xml:space="preserve">
+        <value>发送</value>
+    </data>
+    <data name="ShoutWindowLimit" xml:space="preserve">
+        <value>喊话将在出现20秒后可用。</value>
+    </data>
+    <data name="StatsEntryBronze" xml:space="preserve">
+        <value>铜箱：</value>
+    </data>
+    <data name="StatsEntryFound" xml:space="preserve">
+        <value>找到的宝箱：</value>
+    </data>
+    <data name="StatsEntryGold" xml:space="preserve">
+        <value>金箱：</value>
+    </data>
+    <data name="StatsEntryKilled" xml:space="preserve">
+        <value>击杀的幸福兔：</value>
+    </data>
+    <data name="StatsEntrySilver" xml:space="preserve">
+        <value>银箱：</value>
+    </data>
+    <data name="StatsEntryTime" xml:space="preserve">
+        <value>在优雷卡的时间：</value>
+    </data>
+    <data name="TabHeaderAbout" xml:space="preserve">
+        <value>关于</value>
+    </data>
+    <data name="TabHeaderBunny" xml:space="preserve">
+        <value>幸福兔</value>
+    </data>
+    <data name="TabHeaderChat" xml:space="preserve">
+        <value>聊天</value>
+    </data>
+    <data name="TabHeaderFairy" xml:space="preserve">
+        <value>元灵</value>
+    </data>
+    <data name="TabHeaderGeneral" xml:space="preserve">
+        <value>通用</value>
+    </data>
+    <data name="TabHeaderNotification" xml:space="preserve">
+        <value>通知</value>
+    </data>
+    <data name="TabHeaderMap" xml:space="preserve">
+        <value>地图</value>
+    </data>
+    <data name="TabHeaderEngagements" xml:space="preserve">
+        <value>紧急遭遇战</value>
+    </data>
+    <data name="TabHeaderTower" xml:space="preserve">
+        <value>两歧塔</value>
+    </data>
+    <data name="TabHeaderPot" xml:space="preserve">
+        <value>魔法罐</value>
+    </data>
+    <data name="TabHeaderStats" xml:space="preserve">
+        <value>统计</value>
+    </data>
+    <data name="TableLabelDone" xml:space="preserve">
+        <value>完成</value>
+    </data>
+    <data name="TableLabelEnemyLvl" xml:space="preserve">
+        <value>敌人等级</value>
+    </data>
+    <data name="TableLabelMonster" xml:space="preserve">
+        <value>怪物</value>
+    </data>
+    <data name="LogWindowRefreshTooltip" xml:space="preserve">
+        <value>刷新是必要的，因为游戏需要从服务器请求更新的进度。
+每次使用后有5秒的冷却时间</value>
+    </data>
+    <data name="TabHeaderHelper" xml:space="preserve">
+        <value>助手</value>
+    </data>
+    <data name="OccultWindowNotInTerritory" xml:space="preserve">
+        <value>您不在新月岛区域，此窗口没有任何用处</value>
+    </data>
+    <data name="CEStateInactive" xml:space="preserve">
+        <value>未激活</value>
+    </data>
+    <data name="CEStateRegister" xml:space="preserve">
+        <value>招募成员中</value>
+    </data>
+    <data name="CEStateWarmup" xml:space="preserve">
+        <value>准备开始</value>
+    </data>
+    <data name="CEStateBattle" xml:space="preserve">
+        <value>战斗进行中</value>
+    </data>
+    <data name="MarkerSetCombined" xml:space="preserve">
+        <value>宝箱与胡萝卜</value>
+    </data>
+    <data name="MarkerSetOnlySilver" xml:space="preserve">
+        <value>银宝箱</value>
+    </data>
+    <data name="MarkerSetOnlyBronze" xml:space="preserve">
+        <value>铜宝箱</value>
+    </data>
+    <data name="MarkerSetBunny" xml:space="preserve">
+        <value>幸福兔胡萝卜位置</value>
+    </data>
+    <data name="MarkerSetPot" xml:space="preserve">
+        <value>魔法罐位置</value>
+    </data>
+    <data name="MarkerSetTreasure" xml:space="preserve">
+        <value>所有宝箱</value>
+    </data>
+    <data name="MarkerSetNone" xml:space="preserve">
+        <value>不显示</value>
+    </data>
+    <data name="HeaderActiveCE" xml:space="preserve">
+        <value>当前紧急遭遇战：</value>
+    </data>
+    <data name="HeaderActiveFate" xml:space="preserve">
+        <value>当前FATE：</value>
+    </data>
+    <data name="HeaderActivePot" xml:space="preserve">
+        <value>当前魔法罐FATE：</value>
+    </data>
+    <data name="CollapseablePreviousEngagements" xml:space="preserve">
+        <value>所有先前的紧急遭遇战</value>
+    </data>
+    <data name="HeaderCE" xml:space="preserve">
+        <value>紧急遭遇战：</value>
+    </data>
+    <data name="HeaderFates" xml:space="preserve">
+        <value>FATE：</value>
+    </data>
+    <data name="FateTimeRemaining" xml:space="preserve">
+        <value>剩余时间</value>
+    </data>
+    <data name="FateProgress" xml:space="preserve">
+        <value>进度</value>
+    </data>
+    <data name="FateInfoLastSeen" xml:space="preserve">
+        <value>最后出现：{0}前</value>
+    </data>
+    <data name="FateInfoLastSeenUnknown" xml:space="preserve">
+        <value>最后出现：未知</value>
+    </data>
+    <data name="FateInfoRespawnTimes" xml:space="preserve">
+        <value>刷新时间：[{0}]</value>
+    </data>
+    <data name="FateInfoWalkingTime" xml:space="preserve">
+        <value>步行时间：{0}</value>
+    </data>
+    <data name="ForkedTowerInfoJoinRun" xml:space="preserve">
+        <value>想加入两歧塔队伍吗？</value>
+    </data>
+    <data name="ForkedTowerInfoWarning1" xml:space="preserve">
+        <value>请注意，强烈不建议以个人玩家身份尝试加入两歧塔。这包括在满足天气条件时站在塔的平台上，以及在此期间交纳任意数量的魔纹启动凭证。</value>
+    </data>
+    <data name="ForkedTowerInfoWarning2" xml:space="preserve">
+        <value>如果您想了解更多关于兵武塔的信息，或者希望参加有组织的团体活动，建议加入以下的QQ群之一</value>
+    </data>
+    <data name="ForkedTowerInfoJoinDiscordList" xml:space="preserve">
+        <value>在哪里可以加入有组织的团队？（点击名称）</value>
+    </data>
+    <data name="ForkedTowerInfoPlayerCount" xml:space="preserve">
+        <value>平台上的玩家（20级或以上）：{0}</value>
+    </data>
+    <data name="ForkedTowerInfoPlayerListCollapseable" xml:space="preserve">
+        <value>玩家列表</value>
+    </data>
+    <data name="ForkedTowerNotOnPlatform" xml:space="preserve">
+        <value>不在平台上</value>
+    </data>
+    <data name="ForkedTowerNotSeen" xml:space="preserve">
+        <value>尚未发现两歧塔</value>
+    </data>
+    <data name="OccultTowerActiveIndicator" xml:space="preserve">
+        <value>（激活）</value>
+    </data>
+    <data name="ButtonOpenHelper" xml:space="preserve">
+        <value>打开助手窗口</value>
+    </data>
+    <data name="TabHeaderOccult" xml:space="preserve">
+        <value>新月岛</value>
+    </data>
+    <data name="TabHeaderTracker" xml:space="preserve">
+        <value>Tracker</value>
+    </data>
+</root>

@@ -199,35 +199,24 @@ public class OccultWindow : Window, IDisposable
             ImGuiHelpers.ScaledDummy(10.0f);
 
             Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, Language.ForkedTowerInfoJoinDiscordList);
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "EU:");
-            Helper.BulletLink("CBT", "https://discord.gg/8HUKDA745x");
-            Helper.BulletLink("Savage Slimes", "https://discord.gg/SavageSlimes");
-            Helper.BulletLink("Lunar Forays Group", "https://discord.gg/d5gNTMmqbp");
-            Helper.BulletLink("Late Night", "https://discord.gg/28SRRADTK3");
-            Helper.BulletLink("Students of Baldesion", "https://discord.gg/students-of-baldesion");
-            Helper.BulletLink("Apocalypse", "https://discord.gg/EKK3Ta5QwQ");
-            Helper.BulletLink("Occult Crescent Chaos!", "https://discord.gg/btD94nYhJA");
-            Helper.BulletLink("Double Edge", "https://discord.gg/doubleedge");
-            Helper.BulletLink("Forked Tower Enjoyer Light", "https://discord.gg/forkedtower");
-            Helper.BulletLink("Light Savage Lemmings (German)", "https://discord.gg/p3QwFREXJP");
-            Helper.BulletLink("Conclave d'Exploration (French)", "https://discord.gg/CgSRvTEHh8");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "莫古力:");
+            Helper.BulletLink("莫古力区新月岛柠檬松饼宅急送", "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=e19RQDYIhWHaKYIVPaTO-OHd9USeQ_6o&authKey=hxw1u9QB1POuS3bCLyhOEOcXVwls3g5PqS%2Fk3DYfDsif%2BEci9Hc7vj8gnU%2BcILOs&noverify=0&group_code=1026178002");
 
-            ImGuiHelpers.ScaledDummy(10.0f);
+            ImGuiHelpers.ScaledDummy(5.0f);
 
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "NA:");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "陆行鸟:");
             Helper.BulletLink("FOE", "https://discord.gg/foexiv");
-            Helper.BulletLink("ABBA", "https://discord.gg/abbaffxiv");
-            Helper.BulletLink("CAFE", "https://discord.gg/c-a-f-e");
-            Helper.BulletLink("CEM", "https://discord.gg/cem");
-            Helper.BulletLink("DFO", "https://discord.gg/vjwYEeubeN");
-            Helper.BulletLink("The Help Lines", "https://discord.gg/thehelplines");
 
-            ImGuiHelpers.ScaledDummy(10.0f);
+            ImGuiHelpers.ScaledDummy(5.0f);
 
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "OCE/JP:");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "猫小胖:");
             Helper.BulletLink("Content Achievers [OCE + JP]", "https://discord.gg/FJFxr2U");
-            Helper.BulletLink("Murder of Geese [OCE]", "https://discord.gg/zpGRYsZpRA");
-            Helper.BulletLink("Once Upon a Fork [Elemental DC]", "https://discord.gg/GJxnnYKVHQ");
+
+            ImGuiHelpers.ScaledDummy(5.0f);
+
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "豆豆柴:");
+            Helper.BulletLink("Content Achievers [OCE + JP]", "https://discord.gg/FJFxr2U");
+
         }
     }
 

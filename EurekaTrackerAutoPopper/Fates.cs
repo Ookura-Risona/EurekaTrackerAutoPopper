@@ -247,13 +247,13 @@ public class Fates
 
     private void ScanOccultFates(IFramework _)
     {
-        var local = Plugin.ClientState.LocalPlayer;
+        var local = Plugin.ObjectTable.LocalPlayer;
         if (local == null)
             return;
 
         var towerEngagement = Plugin.Fates.OccultCriticalEncounters[^1];
 
-        var currentTime = DateTimeOffset.Now.ToUnixTimeSeconds();
+        var currentTime = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
         foreach (var bnuuy in BunnyFates)
         {
             foreach (var fate in Plugin.FateTable)
@@ -263,9 +263,6 @@ public class Fates
 
                 bnuuy.Update(fate, currentTime);
                 if (bnuuy.PlayedSound || !Plugin.Configuration.PlayBunnyEffect)
-                    continue;
-
-                if (Plugin.Configuration.OnlyEasyBunny && !bnuuy.Easy)
                     continue;
 
                 bnuuy.PlayedSound = true;
@@ -324,7 +321,7 @@ public class Fates
 
     private unsafe void ScanOccultCEs(IFramework _)
     {
-        var local = Plugin.ClientState.LocalPlayer;
+        var local = Plugin.ObjectTable.LocalPlayer;
         if (local == null)
             return;
 
@@ -341,7 +338,7 @@ public class Fates
             return;
         }
 
-        var currentTime = DateTimeOffset.Now.ToUnixTimeSeconds();
+        var currentTime = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
         foreach (var occultCE in OccultCriticalEncounters)
         {
             var isTowerCE = occultCE.FateId == 48;

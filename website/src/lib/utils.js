@@ -1,4 +1,4 @@
-import { OCCULT_RESPAWN, OCCULT_FATES, OCCULT_ENCOUNTERS } from "$lib/const";
+import { OCCULT_RESPAWN, OCCULT_FATES, OCCULT_ENCOUNTERS, CE_COOLDOWN_MONSTER_KILL, CE_COOLDOWN_RANDOM_SPAWN } from "$lib/const";
 
 /*
  * Checks if a fate/encounter is currently alive based on spawn and death times
@@ -15,21 +15,8 @@ export function isAlive(fate, now = Math.floor(Date.now() / 1000)) {
         return date.toLocaleString('fr-FR');
     }
 
-    try {
-        console.log(`[isAlive ${fate.fate_id}] isAlive called with fate:`, OCCULT_FATES[fate.fate_id].name['fr']);
-    } catch (e) {
-    }
-    try {
-        console.log(`[isAlive ${fate.fate_id}] isAlive called with fate:`, OCCULT_ENCOUNTERS[fate.fate_id].name['fr']);
-    } catch (e) {
-    }
-    console.log(`[isAlive ${fate.fate_id}] spawn_time: ${formatTimestamp(fate.spawn_time)}`);
-    console.log(`[isAlive ${fate.fate_id}] death_time: ${formatTimestamp(fate.death_time)}`);
-    console.log(`[isAlive ${fate.fate_id}] last_seen: ${formatTimestamp(fate.last_seen)}`);
-
     // if both spawn_time and death_time are -1, then the fate/encounter has just been initialized - so it's not alive
     if (fate.spawn_time === -1 && fate.death_time === -1) {
-        console.log(`[isAlive ${fate.fate_id}] Not Alive : spawn_time and death_time are -1 for fate_id ${fate.fate_id}`);
         return false;
     }
 
@@ -39,26 +26,16 @@ export function isAlive(fate, now = Math.floor(Date.now() / 1000)) {
 
     // If no valid death time, alive once spawned
     if (!hasValidDeath) {
-        console.log(
-            `[isAlive ${fate.fate_id}] Alive : no valid death_time (${formatTimestamp(fate.death_time)}) after spawn_time (${formatTimestamp(fate.spawn_time)}) for fate_id ${fate.fate_id}`
-        );
         return true;
     }
 
     // If current time is before spawn, not alive
-    console.log(`[isAlive ${fate.fate_id}] checking if now < spawn_time : ${formatTimestamp(now)} < ${formatTimestamp(fate.spawn_time)}`);
     if (now < fate.spawn_time) {
-        console.log(
-            `[isAlive ${fate.fate_id}] Not Alive : now (${formatTimestamp(now)}) < spawn_time (${formatTimestamp(fate.spawn_time)}) for fate_id ${fate.fate_id}`
-        );
         return false;
     }
 
     // Alive if now is still before death_time
     const alive = now <= fate.death_time;
-    console.log(
-        `[isAlive ${fate.fate_id}] ${alive ? "Alive" : "Not alive"}: now (${formatTimestamp(now)}) ${alive ? "<=" : ">"} death_time (${formatTimestamp(fate.death_time)}) for fate_id ${fate.fate_id}`
-    );
     return alive;
 }
 
@@ -149,4 +126,48 @@ export function formatSeconds(secondsToFormat, format = 'simple') {
     }
 
     return finalString;
+}
+
+/*
+ * Calculates the CE cooldown status
+ * 
+ * @param {Object} encounter - The encounter object with death_time property
+ * @param {number} now - Current timestamp in seconds (defaults to current time)
+ * @returns {Object} Object containing cooldownEndTime, remainingSeconds, and canPop status
+ */
+export function calculateCECooldown(encounter, now = Math.floor(Date.now() / 1000)) {
+    // If encounter is alive or has no death time, no cooldown
+    if (encounter.alive || !encounter.death_time || encounter.death_time === -1) {
+        return {
+            cooldownEndTime: null,
+            remainingSeconds: 0,
+            canPop: true
+        };
+    }
+
+    // Forked Tower (CE 48) doesn't use cooldown system
+    if (encounter.fate_id === 48) {
+        return {
+            cooldownEndTime: null,
+            remainingSeconds: 0,
+            canPop: true
+        };
+    }
+
+    // Get the cooldown time based on spawn type from OCCULT_ENCOUNTERS
+    const encounterData = OCCULT_ENCOUNTERS[encounter.fate_id];
+    const isMonsterKill = encounterData?.spawn_type === true;
+    const cooldownTime = isMonsterKill ? CE_COOLDOWN_MONSTER_KILL : CE_COOLDOWN_RANDOM_SPAWN;
+    
+    // Calculate when cooldown ends
+    const cooldownEndTime = encounter.death_time + cooldownTime;
+    
+    // Calculate remaining seconds
+    const remainingSeconds = Math.max(0, cooldownEndTime - now);
+    
+    return {
+        cooldownEndTime,
+        remainingSeconds,
+        canPop: remainingSeconds <= 0
+    };
 }
